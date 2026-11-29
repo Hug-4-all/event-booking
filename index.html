@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Christmas Canvas & Hot Chocolate</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#f4f4f4;
+}
+
+.hero{
+background:#8B0000;
+color:white;
+padding:60px 20px;
+text-align:center;
+}
+
+.hero h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+padding:30px 20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 0 15px rgba(0,0,0,0.1);
+margin-bottom:20px;
+}
+
+.info{
+line-height:2;
+font-size:18px;
+}
+
+.price{
+font-size:28px;
+font-weight:bold;
+color:#8B0000;
+}
+
+.btn{
+display:inline-block;
+background:#8B0000;
+color:white;
+padding:15px 25px;
+border-radius:10px;
+text-decoration:none;
+margin-top:15px;
+}
+
+form{
+margin-top:20px;
+}
+
+input{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border:1px solid #ccc;
+border-radius:8px;
+}
+
+button{
+width:100%;
+padding:15px;
+background:#8B0000;
+border:none;
+color:white;
+font-size:16px;
+border-radius:8px;
+cursor:pointer;
+}
+
+button:hover{
+background:#a50000;
+}
+
+.success{
+display:none;
+margin-top:15px;
+padding:15px;
+background:#d4edda;
+color:#155724;
+border-radius:8px;
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="hero">
+<h1>🎨 Christmas Canvas & Hot Chocolate</h1>
+<p>Ζωγραφική • Hot Chocolate • Χριστουγεννιάτικη Ατμόσφαιρα</p>
+</div>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Πληροφορίες Event</h2>
+
+<div class="info">
+
+<p>📅 <strong>Ημερομηνία:</strong> 29 Δεκεμβρίου</p>
+
+<p>🕒 <strong>Ώρα:</strong> 18:00</p>
+
+<p>📍 <strong>Τοποθεσία:</strong> Αγία Βαρβάρα</p>
+
+<p>👥 <strong>Διαθέσιμες Θέσεις:</strong> 30</p>
+
+<p class="price">15€ / Άτομο</p>
+
+</div>
+
+<a class="btn" href="#">
+💳 Πληρωμή Θέσης
+</a>
+
+</div>
+
+<div class="card">
+
+<h2>Κράτηση Θέσης</h2>
+
+<form id="bookingForm">
+
+<input type="text" placeholder="Ονοματεπώνυμο" required>
+
+<input type="email" placeholder="Email" required>
+
+<input type="tel" placeholder="Τηλέφωνο" required>
+
+<input type="text" placeholder="Κωδικός Πληρωμής" required>
+
+<button type="submit">
+✅ Ολοκλήρωση Κράτησης
+</button>
+
+</form>
+
+<div class="success" id="success">
+Η κράτησή σας καταχωρήθηκε επιτυχώς!
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+document
+.getElementById('bookingForm')
+.addEventListener('submit', function(e){
+
+e.preventDefault();
+
+document.getElementById('success').style.display='block';
+
+this.reset();
+
+});
+
+</script>
+
+</body>
+</html>
